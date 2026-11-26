@@ -1,0 +1,8 @@
+{
+  "name": "KC PLUMBING WORKS",
+  "description": "Professional plumbing, civil works, complete building plumbing contracts, and core cutting services in Ambernath, Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
